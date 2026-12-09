@@ -1,5 +1,6 @@
 name: 'SyncBackup 8-Byte State Sync'
-description: 'Ultra-fast 8-byte & 32-byte binary state synchronization and payload compression for CI/CD workflows (99.98% smaller than JSON).'
+description: 'Ultra-fast 8-byte binary state sync and data compression for CI/CD (99.98% smaller).'
+
 author: 'syncbackup'
 branding:
   icon: 'zap'
