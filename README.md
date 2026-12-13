@@ -4,8 +4,8 @@ Compress LLM agent state, MCP context payloads, and CI/CD JSON artifacts into **
 
 ## 🚀 Live Interactive Demo & Quick Install
 * **Live Browser Demo (Hugging Face Space):** [Try tokenpack8 Live →](https://huggingface.co) /spaces/tokenpack8/tokenpack8
-* **Python (`PyPI`):** `pip install tokenpack8` ([View Package](https://pypi.org)) /project/tokenpack8/
-* **JavaScript / Node.js (`npm`):** `npm install tokenpack8` ([View Package](https://npmjs.com)) /package/tokenpack8
+* **Python (`PyPI`):** `pip install tokenpack8` ([View Package](https://pypi.org)/project/tokenpack8/)
+* **JavaScript / Node.js (`npm`):** `npm install tokenpack8` ([View Package](https://npmjs.com)/package/tokenpack8)
 * **MCP Server Endpoint (Claude / Cursor):** (`https://ts.net)
 * **120+ Specialized Compression Tools:** [Explore Tools →](https://ts.net) 
 
