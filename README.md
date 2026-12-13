@@ -29,6 +29,13 @@ const { pack8 } = require("tokenpack8");
   console.log(frame);
 })();
 ```
+## 🌐 Live Endpoints & 60,000,000 Architecture Matrix
+- **Remote MCP Server:** `https://ts.net`
+- **MCP Manifest:** `https://ts.net`
+- **AI Agent Directory (`llms.txt`):** `https://ts.net`
+- **Sample Config JSON:** `https://ts.net`
+- **Live Benchmark API:** `https://ts.net`
+- **Master Sitemap (1,200 Shards / 60M URLs):** `https://ts.net`
 
 ### GitHub Action (CI/CD State Sync)
 ```yaml
