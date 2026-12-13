@@ -1,7 +1,6 @@
 # tokenpack8 MCP Server
 [![tokenpack8 MCP server](https://glama.ai/mcp/servers/syncbackup/sync-action/badges/score.svg)](https://glama.ai/mcp/servers/syncbackup/sync-action)
-# tokenpack8 MCP Server
-[![tokenpack8 MCP server](https://glama.ai)](https://glama.ai)
+
 # ⚡ SyncBackup — 8-Byte Deterministic AI Compression Engine (`tokenpack8`)
 
 > **Compress repetitive JSON & AI agent memory states into deterministic 8-byte binary frames.**  
