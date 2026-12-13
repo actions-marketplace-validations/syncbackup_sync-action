@@ -1,4 +1,7 @@
 # tokenpack8 MCP Server
+[![tokenpack8 MCP server](https://glama.ai/mcp/servers/syncbackup/sync-action/badges/score.svg)](https://glama.ai/mcp/servers/syncbackup/sync-action)
+
+
 
 An open-source Model Context Protocol (MCP) server written in Python that provides deterministic payload compression and decompression tools for LLM agents and JSON context frames.
 
