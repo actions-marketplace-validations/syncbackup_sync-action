@@ -1,7 +1,7 @@
 # tokenpack8 MCP Server
 [![tokenpack8 MCP server](https://glama.ai/mcp/servers/syncbackup/sync-action/badges/score.svg)](https://glama.ai/mcp/servers/syncbackup/sync-action)
-
-
+# tokenpack8 MCP Server
+[![tokenpack8 MCP server](https://glama.ai)](https://glama.ai)
 # ⚡ SyncBackup — 8-Byte Deterministic AI Compression Engine (`tokenpack8`)
 
 > **Compress repetitive JSON & AI agent memory states into deterministic 8-byte binary frames.**  
@@ -10,10 +10,10 @@
 ---
 
 ### 🚀 Live Engine & Interactive Playground
-* **🌐 Live Dashboard & Calculator:** [https://ts.net](https://ts.net)
-* **🛠️ 10,000,000 Specialized AI & Data Tools:** [https://ts.net](https://ts.net)
-* **🤖 AI Agent Discovery (`llms.txt` & MCP):** [https://ts.net](https://ts.net) | `https://ts.net`
-* **📜 OpenAPI 3.0 Spec:** [https://ts.net](https://ts.net)
+* **🌐 Live Dashboard & Calculator:** https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net
+* **🛠️ 10,000,000 Specialized AI & Data Tools:** https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net/tools
+* **🤖 AI Agent Discovery (`llms.txt` & MCP):** https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net/llms.txt | `https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net/mcp`
+* **📜 OpenAPI 3.0 Spec:** https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net/openapi.json
 
 ---
 
@@ -26,7 +26,7 @@
 
 ### ⚡ Quickstart (`cURL`)
 ```bash
-curl -X POST https://ts.net \
+curl -X POST https://mohammed-thinkpad-e15-gen-2.tailffb606.ts.net/v1/api/pack8 \
   -H "Authorization: Bearer YOUR_TRIAL_KEY" \
   -H "Content-Type: application/json" \
   -d '{"payload":{"agent_id":"worker_01","state":"active","step":1}}'
